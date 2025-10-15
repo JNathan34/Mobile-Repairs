@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mubasher Mobile Repairs</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <i data-lucide="phone"></i>
+                    <span>Mubasher Mobile Repairs</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <button onclick="scrollToSection('home')" data-testid="nav-home">Home</button>
+                    <button onclick="scrollToSection('services')" data-testid="nav-services">Services</button>
+                    <button onclick="scrollToSection('about')" data-testid="nav-about">About</button>
+                    <button onclick="scrollToSection('contact')" data-testid="nav-contact">Contact</button>
+                </nav>
+
+                    <!-- Mobile menu button -->
+                    <button class="mobile-menu-btn" onclick="toggleMobileMenu()" data-testid="button-mobile-menu">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div class="nav-mobile" id="mobileNav">
+                <div class="nav-mobile-content">
+                    <button onclick="scrollToSection('home'); closeMobileMenu();" data-testid="mobile-nav-home">Home</button>
+                    <button onclick="scrollToSection('services'); closeMobileMenu();" data-testid="mobile-nav-services">Services</button>
+                    <button onclick="scrollToSection('about'); closeMobileMenu();" data-testid="mobile-nav-about">About</button>
+                    <button onclick="scrollToSection('contact'); closeMobileMenu();" data-testid="mobile-nav-contact">Contact</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        
+        <div class="hero-content">
+            <div class="hero-inner">
+                <h1>
+                    Reliable Repairs
+                    <span class="hero-highlight">Every Time</span>
+                </h1>
+                
+                <p class="hero-description">
+                    Professional mobile phone repair services by Mubasher.
+Expert repairs for all major phone brands, including screen replacements, battery upgrades, and software fixes — fast, reliable, and tailored to your needs.
+                </p>
+
+                <!-- Feature highlights -->
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <i data-lucide="cpu"></i>
+                        <span>Expert Repair Services</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i data-lucide="zap"></i>
+                        <span>Fast and Affordable Solutions</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i data-lucide="shield"></i>
+                        <span>Quality Parts and Customer Care</span>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-lg" onclick="scrollToSection('contact')" data-testid="button-get-started">
+                        Get Started
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+                    
+                    <button class="btn btn-outline btn-lg" onclick="scrollToSection('services')" data-testid="button-learn-more">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-indicator-content">
+                <span>Scroll down</span>
+                <div class="scroll-indicator-mouse">
+                    <div class="scroll-indicator-wheel"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2>Professional Services</h2>
+                <p>From gaming powerhouses to professional workstations, I deliver custom solutions tailored to your specific needs and budget.</p>
+            </div>
+
+            <!-- Main Services Grid -->
+            <div class="services-grid">
+                <div class="service-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i data-lucide="wrench"></i>
+                        </div>
+                        <h3>Repairs</h3>
+                        <p>Professional repair services for all major smartphone brands</p>
+                    </div>
+                    
+                    <div class="service-content">
+                        <ul class="service-features">
+                            <li><i data-lucide="chevron-right"></i><span>Screen and display replacementsspan></li>
+                            <li><i data-lucide="chevron-right"></i><span>Battery and charging port repairs</span></li>
+                            <li><i data-lucide="chevron-right"></i><span>Camera and speaker fixes</span></li>
+                            <li><i data-lucide="chevron-right"></i><span>Water and hardware damage repairs</span></li>
+                        </ul>
+                        
+                        <button class="btn btn-primary" onclick="scrollToSection('contact')" data-testid="button-inquire-gaming-pcs">
+                            Get Quote
+                        </button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i data-lucide="settings"></i>
+                        </div>
+                        <h3>Upgrades</h3>
+                        <p>Enhance your device for better performance and longer life</p>
+                    </div>
+                    
+                    <div class="service-content">
+                        <ul class="service-features">
+                            <li><i data-lucide="chevron-right"></i><span>Battery and storage upgrades</span></li>
+                            <li><i data-lucide="chevron-right"></i><span>Camera lens and housing replacements</span></li>
+                            <li><i data-lucide="chevron-right"></i><span>Accessory installations</span></li>
+                            <li><i data-lucide="chevron-right"></i><span>Performance and system optimization</span></li>
+                        </ul>
+                        
+                        <button class="btn btn-outline" onclick="scrollToSection('contact')" data-testid="button-inquire-workstations">
+                            Get Quote
+                        </button>
+                    </div>
+                </div>
+				
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i data-lucide="message-square"></i>
+                        </div>
+                        <h3>Diagnostics</h3>
+                        <p>Comprehensive testing to find and fix issues fast</p>
+                    </div>
+                    
+                    <div class="service-content">
+                        <ul class="service-features">
+                            <li><i data-lucide="chevron-right"></i><span>Full hardware and software inspections</span></li>
+                            <li><i data-lucide="chevron-right"></i><span>Fault identification and repair recommendations</span></li>
+                            <li><i data-lucide="chevron-right"></i><span>Performance and temperature checks</span></li>
+                            <li><i data-lucide="chevron-right"></i><span>Pre-purchase and post-repair testing</span></li>
+                        </ul>
+                        
+                        <button class="btn btn-outline" onclick="scrollToSection('contact')" data-testid="button-inquire-consultation">
+                            Get Quote
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2>About Mubasher Mobile Repairs</h2>
+                <p>Passionate about providing reliable mobile repair solutions with meticulous attention to detail.</p>
+            </div>
+
+            <div class="about-content">
+                <!-- Image and intro -->
+                <div class="about-image-section">
+                    <div class="about-image">
+                        <img src="attached_assets/about.jpg" alt="Jacob Nathan's PC Building Workspace">
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="about-card-header">
+                            <div class="about-card-icon">
+                                <i data-lucide="wrench"></i>
+                            </div>
+                            <div>
+                                <h3>Expert Craftsmanship</h3>
+                                <p>Precision in every repair</p>
+                            </div>
+                        </div>
+                        <p>Every component is carefully handled and every repair performed meticulously to ensure your device works flawlessly, reliably, and looks as good as new.</p>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="about-text-section">
+                    <div>
+                        <h3>Professional Mobile Repair Services</h3>
+                        <p class="about-description">
+                            With years of experience in mobile device repair, I specialize in restoring smartphones and 
+                            tablets to peak performance. Whether you need a cracked screen replaced, a battery 
+                            upgraded, data recovered, or software issues resolved, I provide fast, reliable, and 
+                            professional service that keeps your devices running like new. 
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="about-highlight">
+                                <i data-lucide="zap"></i>
+                                <span>Fast Repairs</span>
+                            </div>
+                            <div class="about-highlight">
+                                <i data-lucide="shield"></i>
+                                <span>Quality Assured</span>
+                            </div>
+                        </div>
+
+                        <!-- Certifications -->
+                        <div class="certifications">
+                            <h4>Certifications</h4>
+                            <div class="certification-badges">
+                                <span class="badge">CompTIA A+ Certified Mobile Repair Specialist</span>
+                                <span class="badge">Hardware Diagnostics Expert</span>
+                                <span class="badge">Software Troubleshooting Professional</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-lg" onclick="scrollToSection('contact')" data-testid="button-contact-jacob">
+                            <i data-lucide="mail"></i>
+                            Get In Touch
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <div class="stat-value">100+</div>
+                    <div class="stat-label">Repairs Completed</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <div class="stat-value">7+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i data-lucide="check-circle"></i>
+                    </div>
+                    <div class="stat-value">24/7</div>
+                    <div class="stat-label">Support Available</div>
+                </div>
+            </div>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+            <h2>Get In Touch</h2>
+            <p>Ready to build your dream PC? Let's discuss your requirements and create something amazing together.</p>
+        </div>
+
+        <div class="contact-content">
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <div>
+                    <h3>Contact Information</h3>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p class="contact-detail-content">mubashermobilerepairs@gmail.com</p>
+                                <p class="contact-detail-description">Get in touch for quotes and inquiries</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <i data-lucide="clock"></i>
+                            </div>
+                            <div>
+                                <h4>Response Time</h4>
+                                <p class="contact-detail-content">Within 24 hours</p>
+                                <p class="contact-detail-description">Quick turnaround on all inquiries</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div>
+                                <h4>Service Area</h4>
+                                <p class="contact-detail-content">Local & Remote</p>
+                                <p class="contact-detail-description">Serving clients locally and nationwide</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Info Card -->
+                <div class="consultation-card">
+                    <div class="consultation-header">
+                        <i data-lucide="pound-sterling"></i>
+                        <h4>Free Consultation</h4>
+                    </div>
+                    <p>Get expert advice on your build requirements, component selection, and budget planning at no cost.</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-section">
+                <div class="contact-form-card">
+                    <div class="contact-form-header">
+                        <i data-lucide="send"></i>
+                        <h3>Start Your Project</h3>
+                    </div>
+
+                    <!-- ✅ Web3Forms version -->
+                    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                        <!-- Access Key (replace with yours if different) -->
+                        <input type="hidden" name="access_key" value="0a567fab-f33e-4c2c-93f3-0ac35adf09e0">
+
+                        <!-- Basic Info -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number (Optional)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+                        </div>
+
+<!-- Device Selection -->
+<div class="form-row">
+    <div class="form-group">
+        <label for="projectType">Device Type</label>
+        <select id="projectType" name="projectType" onchange="updateModels()">
+            <option value="">Select device type</option>
+            <option value="iphone">iPhone</option>
+            <option value="samsung">Samsung</option>
+            <option value="google">Google Pixel</option>
+            <option value="oneplus">OnePlus</option>
+            <option value="xiaomi">Xiaomi</option>
+            <option value="other">Other</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="model">Phone Model</label>
+        <select id="model" name="model">
+            <option value="">Select model</option>
+        </select>
+    </div>
+</div>
+
+<script>
+    const models = {
+        iphone: ["iPhone 15", "iPhone 15 Pro", "iPhone 14", "iPhone 13"],
+        samsung: ["Galaxy S25 Ultra", "Galaxy S24", "Galaxy Note 23", "Galaxy A54"],
+        google: ["Pixel 8", "Pixel 8 Pro", "Pixel 7a"],
+        oneplus: ["OnePlus 12", "OnePlus 11", "OnePlus Nord 3"],
+        xiaomi: ["Mi 13", "Redmi Note 13", "Mi 12T"],
+        other: ["Other Model"]
+    };
+
+    function updateModels() {
+        const brand = document.getElementById("projectType").value;
+        const modelSelect = document.getElementById("model");
+        modelSelect.innerHTML = '<option value="">Select model</option>'; // Reset options
+
+        if (brand && models[brand]) {
+            models[brand].forEach(model => {
+                const option = document.createElement("option");
+                option.value = model;
+                option.textContent = model;
+                modelSelect.appendChild(option);
+            });
+        }
+    }
+</script>
+
+
+                        <!-- Message -->
+                        <div class="form-group">
+                            <label for="message">Phone Details</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your requirements, intended use, preferred components, or any specific needs..."></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">
+                            <i data-lucide="send"></i>
+                            <span>Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+            <!-- Bottom Section -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        © <span id="currentYear">2024</span> Mubasher Mobile Repairs. All rights reserved.
+                    </div>
+                    
+                    <div class="footer-tagline">
+                        Custom PC Building • Technical Consultation • System Assembly
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Toast -->
+    <div id="toast" class="toast hidden">
+        <div class="toast-content">
+            <i data-lucide="check-circle"></i>
+            <div class="toast-text">
+                <div class="toast-title">Message Sent Successfully!</div>
+                <div class="toast-description">Thank you for your inquiry. Mubasher will get back to you within 24 hours.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
